@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Online Shopping</title>
+  </head>
+  <style>
+    * {
+      padding: 0%;
+      margin: 0;
+    }
+    h1 {
+      text-align: center;
+    }
+    .online-shopping-container {
+      max-width: 800px;
+      margin: 10px auto;
+      padding: 10px;
+      background-color: white;
+      border-radius: 5px;
+      box-shadow: 0px 5px 8px gray;
+    }
+    body {
+      background-color: lightgray;
+    }
+    .product-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      margin: 10px 0;
+    }
+    button {
+      padding: 10px;
+      background-color: blue;
+      color: white;
+      border-radius: 5px;
+      border: none;
+    }
+    button:hover {
+      background-color: darkblue;
+      cursor: pointer;
+    }
+    h2 {
+      margin: 10px 0;
+    }
+    #feedback {
+      position: fixed;
+      top: 20px;
+      right: 50px;
+      background-color: white;
+      padding: 10px;
+      display: none;
+    }
+    #total-price {
+      text-align: right;
+    }
+    .image {
+      height: 100px;
+      width: 100px;
+    }
+    #finalPurchase {
+      padding: 25px;
+      text-align: center;
+      font-size: 30px;
+      display: none;
+    }
+  </style>
+  <body>
+    <div class="online-shopping-container">
+      <h1>Online Shopping</h1>
+      <p id="feedback"></p>
+      <h2>Avaiable Products</h2>
+      <div id="product-data">
+        <!-- <div class="product-row">
+          <img
+            class="image"
+            src="https://m.media-amazon.com/images/I/61kWB+uzR2L._AC_SL1500_.jpg"
+          />
+          <p>Wireless Earbuds - Rs.1999</p>
+          <button>Add to cart</button>
+        </div> -->
+      </div>
+      <h2>mycart</h2>
+      <div id="cart-data">
+        <!-- <div class="product-row"  >
+            <p>Wireless Earbuds - Rs.1999</p>
+            <button>Remove</button>
+        </div> -->
+      </div>
+      <h2 id="total-price">Rs.0</h2>
+      <h2>Actions</h2>
+      <button id="priceSort">Sort by Price</button>
+      <button id="clear-cart-button">Clear Cart</button>
+      <button id="purchase">Purchase</button>
+      <p id="finalPurchase"></p>
+    </div>
+    <script src="style.js"></script>
+  </body>
+</html>
